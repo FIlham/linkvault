@@ -1,0 +1,17 @@
+{
+  "name": "linkvault",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/**\" dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:api": "pnpm --filter api dev",
+    "db:push": "pnpm --filter api db:push",
+    "db:studio": "pnpm --filter api db:studio",
+    "db:generate": "pnpm --filter api db:generate",
+    "build": "pnpm --parallel --filter \"./apps/**\" build",
+    "start": "pnpm --parallel --filter \"./apps/**\" start"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
